@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Card - Donald Trump</title>
+    <!-- Importing Poppins font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --card-bg: #ffffff;
+            --text-main: #2d3436;
+            --text-secondary: #636e72;
+            --accent-blue: #0984e3;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--primary-gradient);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: var(--card-bg);
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .profile-card h2 {
+            color: var(--accent-blue);
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            font-weight: 600;
+            opacity: 0.8;
+        }
+        .profile-card h1 {
+            color: black;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            font-weight: 600;
+            opacity: 0.8;
+        }
+
+        .image-container {
+            width: 120px;
+            height: 120px;
+            background: #dfe6e9;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 4px solid #f1f2f6;
+            overflow: hidden;
+        }
+
+        .image-container svg {
+            width: 60px;
+            height: 60px;
+            fill: #b2bec3;
+        }
+
+        .name {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 5px;
+        }
+
+        .stream {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .bio {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            margin-bottom: 25px;
+        }
+
+        .divider {
+            height: 2px;
+            width: 50px;
+            background: var(--accent-blue);
+            margin: 0 auto 25px;
+            border-radius: 2px;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 480px) {
+            .profile-card {
+                padding: 30px 20px;
+            }
+            .name {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <h1>Student Profile Card</h1>
+        <div class="image-container">
+            <!-- SVG Placeholder for profile picture -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+            <img src="profile.jpg" alt="Profile Picture" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        
+        <h2 class="name">Donald Trump</h1>
+        <p class="stream">Nuclear Science</p>
+        
+        <div class="divider"></div>
+        
+        <p class="bio">
+            I am a student of the most powerful nation and an aspiring political professional. I enjoy learning how to build missiles and solve problems with technology. My goal is to destroy half of the Earth to help people.
+        </p>
+        <button onclick="window.open('https://x.com/realDonaldTrump', '_blank')" 
+        style="padding: 10px 20px; background-color: #000; color: #fff; border: none; border-radius: 5px; cursor: pointer;">
+    View on X
+    </div>
+
+</body>
+</html>
